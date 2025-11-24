@@ -3,29 +3,28 @@
 **Reference:** `../visual_guide/guide.md`
 
 ## Visual State
-*   **Active Elements (Highlighted):**
-    1.  **Top Right Quadrant:** THE INSPECTOR
-        *   *Icon:* Clipboard with a red "X" or green checkmark.
-        *   *Glow:* Warning Red (initially) -> Safe Green.
-    2.  **Bottom Left Quadrant:** THE SITE MANAGER
-        *   *Icon:* Construction worker pointing.
-        *   *Glow:* Active Orange/Yellow.
-
-*   **Inactive Elements (Dimmed):**
-    *   Top Left (The Blueprints)
-    *   Center Circle (The Model Home)
-    *   Bottom Right (The Apprentice)
+*   **Scene:** "The Stop Work Order"
+    *   **Foreground:**
+        *   **The Inspector:** A Human in a safety vest/hard hat holding a clipboard and a "STOP" paddle.
+        *   **The Robot:** A **Simple Steampunk Robot** (smooth brass) holding a trowel, looking surprised/guilty.
+    *   **Action:** The Inspector is physically blocking the Robot and pointing sternly at a "Crooked Brick" in the wall.
+    *   **Background:** A partially built brick wall with one obvious mistake.
+    *   **Label:** "THE INSPECTOR"
+    *   **Subtext:** "Trust but Verify."
 
 ## Animation Notes
-*   **The Inspector:**
-    *   Show a "Stop" sign popping up.
-    *   Visual: A barrier dropping down in front of a "bad brick."
-*   **The Site Manager:**
-    *   Visual: A "cursor" or hand moving across the screen, highlighting a specific block, then deleting it and replacing it.
+*   **Action:**
+    *   The Robot tries to place a brick.
+    *   The Inspector's "STOP" paddle pops up instantly.
+    *   A red "X" appears over the bad brick.
 
 ## Nano Banana Prompt
-> **Prompt:** An infographic layout with a central circle and four surrounding quadrants in the **"Nano Banana Clean Tech" style**.
-> *   **Style:** Professional, flat 2D vector art. Clean lines, matte finishes.
-> *   **Top-Right Quadrant:** A vector clipboard with a checklist and a Coral Red "STOP" sign icon (The Inspector).
-> *   **Bottom-Left Quadrant:** A construction worker in a hard hat (vector illustration, natural proportions) pointing authoritatively (The Site Manager).
-> *   **Composition:** The other quadrants are dimmed. Background is off-white or slate with a subtle technical grid. Active quadrants use Coral Red and Nano Banana Yellow accents. No neon glow.
+> **Prompt:** A commercial illustration in the **"1950s Home Builder" style** showing a construction inspector stopping a robot.
+> *   **Format:** **9:16 aspect ratio (vertical/TikTok format)**. Main content concentrated in the **top 2/3** of the image.
+> *   **Style:** Vintage 1950s ad, halftone shading, offset print colors.
+> *   **Top Section (Main Content):**
+>     *   **Scene:** A **Human Inspector** (hard hat, clipboard) is holding up a hand to stop a **Simple Steampunk Robot** (smooth brass, rivets) from working.
+>     *   **Action:** The Inspector is pointing at a crooked brick in the wall they are building. The Robot looks surprised.
+>     *   **Background:** A partially built brick wall with one obvious mistake.
+> *   **Bottom Third:** Minimal content or subtle background texture. Main label "THE INSPECTOR" with subtext "Trust but Verify" in retro typography.
+> *   **Colors:** Teal, Burnt Orange, Mustard. Aged paper texture.

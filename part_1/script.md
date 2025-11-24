@@ -15,9 +15,7 @@ We need to talk about *why* your AI experience varies wildly, and why the result
 **Speaker:**
 Here’s the reality: When you give an AI a task, it’s not making one big decision. It’s making thousands of tiny ones along the way.
 
-Where to put the file? Which color hex code? How to handle errors?
-
-Now, the foundational stuff—like "use React"—you probably agree on. But the closer those decisions get to your specific app context, the more likely the AI is to guess wrong because it isn't *you*.
+Now, the fundamental stuff—like "How large should this function be? What's a good package organization for this language? Should this be a class or a function?" - you probably agree on. But the closer those decisions get to your specific app context, the more likely the AI is to guess wrong because it isn't *you*.
 
 **(Speaker looks seriously at camera)**
 

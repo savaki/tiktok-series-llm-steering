@@ -2,33 +2,30 @@
 
 **Reference:** `../visual_guide/guide.md`
 
-## Visual State (Initial)
-*   **Active Elements (Highlighted):**
-    1.  **Bottom Right Quadrant:** THE APPRENTICE
-        *   *Icon:* Junior worker with a thought bubble `?`.
-        *   *Glow:* Friendly Blue/Teal.
-
-*   **Inactive Elements (Dimmed):**
-    *   All others.
-
-## Visual State (Final Summary)
-*   **All Elements Active:**
-    *   Top Left: Blueprints
-    *   Center: Model Home
-    *   Top Right: Inspector
-    *   Bottom Left: Site Manager
-    *   Bottom Right: Apprentice
-*   **Visual Unity:** They all connect with lines to the center, forming a complete "shield" or "badge" shape.
+## Visual State
+*   **Scene:** "The Question"
+    *   **Foreground:**
+        *   **The Robot:** A **Simple Steampunk Robot** (smooth brass) holding two different items (e.g., a red brick in one hand, a blue brick in the other).
+        *   **Expression:** Looking confused/uncertain with a thought bubble containing a large "?".
+    *   **Action:** The Robot is turning toward the Human Architect, gesturing with the items as if asking "Which one?"
+    *   **Human:** The Architect is standing nearby, attentive and ready to help.
+    *   **Label:** "THE APPRENTICE"
+    *   **Subtext:** "Ask when unsure."
 
 ## Animation Notes
-*   **The Apprentice:**
-    *   The `?` bubble turns into a `!` bubble or a "Speech Bubble" (representing the question being asked).
-*   **Finale:**
-    *   All 5 icons light up in sequence (1, 2, 3, 4, 5).
-    *   A final "Checkmark" or "Perfect House" appears overlaid on the whole group.
+*   **Action:**
+    *   The Robot picks up both items.
+    *   The "?" bubble appears above its head.
+    *   The Robot turns to the Human.
+    *   A speech bubble or gesture line connects them.
 
 ## Nano Banana Prompt
-> **Prompt:** A complete infographic dashboard showing 5 connected elements in the **"Nano Banana Clean Tech" style**.
-> *   **Style:** Professional, flat 2D vector art. Clean lines, matte finishes.
-> *   **Elements:** Center: Architectural vector illustration of a Model Home. Top-Left: Blueprints. Top-Right: Inspector Clipboard. Bottom-Left: Site Manager Hard Hat. Bottom-Right: A Junior Developer/Apprentice vector character holding a tool.
-> *   **Composition:** All elements are fully active, connected by clean lines to the center. A large, translucent Green shield or checkmark overlays the entire image. Background is off-white or slate. Sophisticated, professional color palette.
+> **Prompt:** A commercial illustration in the **"1950s Home Builder" style** showing a robot asking for help.
+> *   **Format:** **9:16 aspect ratio (vertical/TikTok format)**. Main content concentrated in the **top 2/3** of the image.
+> *   **Style:** Vintage 1950s ad, halftone shading, offset print colors.
+> *   **Top Section (Main Content):**
+>     *   **Scene:** A **Simple Steampunk Robot** (smooth brass, rivets) is holding two different colored bricks (red and blue), looking confused with a large "?" thought bubble above its head.
+>     *   **Action:** The Robot is turning toward a **Human Architect** (suit, fedora) as if asking "Which one should I use?"
+>     *   **Background:** A partially built wall or construction site.
+> *   **Bottom Third:** Minimal content or subtle background texture. Main label "THE APPRENTICE" with subtext "Ask when unsure" in retro typography.
+> *   **Colors:** Teal, Burnt Orange, Mustard. Aged paper texture.
