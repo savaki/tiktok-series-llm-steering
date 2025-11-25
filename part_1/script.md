@@ -20,7 +20,8 @@ Now, the fundamental stuff—like "How large should this function be? What's a g
 **(Speaker looks seriously at camera)**
 
 **Speaker:**
-We call this "The Crooked House Effect."
+**Speaker:**
+We call this "The Crooked House Effect." That space between your vision and the result? That's the **Misalignment Gap**.
 
 Every tiny wrong guess is a chance for drift. The cumulative effect is a final product that *technically* works—it has a roof and walls—but the doors don't close and the floor is slanted.
 
